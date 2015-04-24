@@ -1,3 +1,3 @@
 Welcome to the 0414_SinifCalismalari_Oyunlar wiki!
 
-Deneme amacıyla oluşturduğum birşey
+Deneme amacıyla oluşturduğum birşey içerisinde html'de yapılmış bir kaç oyun var.
